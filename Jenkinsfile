@@ -1,13 +1,6 @@
 pipeline {
     agent any
 
-    parameters {
-        choice(
-            name: 'ENVIRONMENT',
-            choices: ['dev', 'stg', 'prod'],
-            description: 'Select deployment environment'
-        )
-    }
 
     environment {
         AWS_ACCESS_KEY_ID = credentials('aws-access-key')
